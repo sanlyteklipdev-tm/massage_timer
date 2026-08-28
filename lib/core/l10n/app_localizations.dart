@@ -45,7 +45,7 @@ class S {
   String get _lang => _locale.languageCode;
 
   // ── Navigation ─────────────────────────────────────
-  String get tables => _t('Stol', 'Столы', 'Tables');
+  String get tables => _t('Otag', 'Кабинеты', 'Rooms');
   String get reports => _t('Hasabat', 'Отчёты', 'Reports');
   String get settings => _t('Sazlama', 'Настройки', 'Settings');
   String get customers => _t('Müşderi', 'Клиенты', 'Customers');
@@ -150,37 +150,38 @@ class S {
   // ── Tables Screen ─────────────────────────────────
   String get appTitle => 'Sanly Massage';
   String activeTablesCount(int active, int total) => _t(
-    '$active aktiw / $total stol',
-    '$active акт. / $total стол',
-    '$active active / $total tables',
+    '$active aktiw / $total otag',
+    '$active акт. / $total каб.',
+    '$active active / $total rooms',
   );
-  String get addTable => _t('Stol goş', 'Добавить стол', 'Add Table');
-  String get noTables => _t('Stol ýok', 'Нет столов', 'No Tables');
+  String get addTable => _t('Otag goş', 'Добавить кабинет', 'Add Room');
+  String get noTables => _t('Otag ýok', 'Нет кабинетов', 'No Rooms');
   String get noTablesHint => _t(
-    'Oýunçylary goşmak üçin ilki stol goşuň',
-    'Добавьте первый стол для начала',
-    'Add your first table to get started',
+    'Müşderi goşmak üçin ilki otag goşuň',
+    'Добавьте первый кабинет для начала',
+    'Add your first room to get started',
   );
   String get errorPrefix => _t('Ýalňyşlyk', 'Ошибка', 'Error');
   String get searchTableHint =>
-      _t('Stol adyny gözle...', 'Поиск стола...', 'Search table...');
+      _t('Otag adyny gözle...', 'Поиск кабинета...', 'Search room...');
   String get noSearchResult =>
-      _t('Şeýle atly stol tapylmady', 'Стол не найден', 'No table found');
+      _t('Şeýle atly otag tapylmady', 'Кабинет не найден', 'No room found');
   String get active => _t('Aktiw', 'Активен', 'Active');
   String get available => _t('Boş', 'Свободен', 'Available');
-  String personCount(int n) => _t('$n adam', '$n чел.', '$n players');
+  String personCount(int n) => _t('$n adam', '$n чел.', '$n clients');
   String get perHour => _t('/sagat', '/час', '/hour');
   String get perHourShort => _t('TMT/sag', 'TMT/час', 'TMT/hr');
 
   // ── Table Detail ───────────────────────────────────
   String get tableTotalBill =>
-      _t('Stoluň umumy hasaby', 'Общий счёт стола', 'Table Total');
+      _t('Otagyň umumy hasaby', 'Общий счёт кабинета', 'Room Total');
   String get time => _t('Wagt', 'Время', 'Time');
   String get activePlayers =>
-      _t('Aktiw oýunçylar', 'Активные игроки', 'Active Players');
-  String get addPlayer => _t('Oýunçy goşmak', 'Добавить игрока', 'Add Player');
+      _t('Aktiw müşderiler', 'Активные клиенты', 'Active Clients');
+  String get addPlayer =>
+      _t('Müşderi goşmak', 'Добавить клиента', 'Add Client');
   String get addPlayersHint =>
-      _t('Oýunçy goşmak', 'Добавьте игрока', 'Add players');
+      _t('Müşderi goşmak', 'Добавьте клиента', 'Add clients');
   String get recentActions =>
       _t('Soňky hereketler', 'Последние действия', 'Recent Actions');
   String get noFinishedSessions => _t(
@@ -191,11 +192,12 @@ class S {
   String get stop => _t('Sakla', 'Стоп', 'Stop');
 
   // ── Add Table Sheet ────────────────────────────────
-  String get addNewTable => _t('Täze stol goş', 'Новый стол', 'Add New Table');
-  String get editTable => _t('Stoly üýtget', 'Изменить стол', 'Edit Table');
-  String get tableName => _t('Stol ady', 'Название стола', 'Table Name');
+  String get addNewTable =>
+      _t('Täze otag goş', 'Новый кабинет', 'Add New Room');
+  String get editTable => _t('Otagy üýtget', 'Изменить кабинет', 'Edit Room');
+  String get tableName => _t('Otag ady', 'Название кабинета', 'Room Name');
   String get tableNameHint =>
-      _t('Meselem: Stol 1', 'Например: Стол 1', 'e.g. Table 1');
+      _t('Meselem: Otag 1', 'Например: Кабинет 1', 'e.g. Room 1');
   String get pricePerHour =>
       _t('Sagatlyk baha (TMT)', 'Цена за час (TMT)', 'Price per hour (TMT)');
   String get enterName => _t('Adyny ýazyň', 'Введите название', 'Enter name');
@@ -206,19 +208,20 @@ class S {
   String get save => _t('Ýatda sakla', 'Сохранить', 'Save');
 
   // ── Add Session Sheet ──────────────────────────────
-  String get addPlayerTitle => _t('Oýun goş', 'Добавить игрока', 'Add Player');
+  String get addPlayerTitle =>
+      _t('Müşderi goş', 'Добавить клиента', 'Add Client');
   String get singleAdd => _t('Ýeke-ýekeden', 'По одному', 'Single');
   String get bulkAdd => _t('Köp adam (Bulk)', 'Несколько (Bulk)', 'Bulk Add');
-  String get playerName => _t('Müşderiniň ady', 'Имя клиента', 'Player Name');
+  String get playerName => _t('Müşderiniň ady', 'Имя клиента', 'Client Name');
   String get playerNameHint =>
       _t('Meselem: Serdar', 'Например: Иван', 'e.g. John');
   String get howManyPlayers =>
-      _t('Näçe adam?', 'Сколько человек?', 'How many players?');
-  String get defaultPlayerName => _t('Adam', 'Игрок', 'Player');
+      _t('Näçe adam?', 'Сколько человек?', 'How many clients?');
+  String get defaultPlayerName => _t('Müşderi', 'Клиент', 'Client');
   String get bulkAddHint => _t(
-    'Oýunçylar awtomatiki "$defaultPlayerName 1, $defaultPlayerName 2..." diýip goşular.',
-    'Игроки добавятся автоматически как "$defaultPlayerName 1, $defaultPlayerName 2..."',
-    'Players will be auto-named "$defaultPlayerName 1, $defaultPlayerName 2..."',
+    'Müşderiler awtomatiki "$defaultPlayerName 1, $defaultPlayerName 2..." diýip goşular.',
+    'Клиенты добавятся автоматически как "$defaultPlayerName 1, $defaultPlayerName 2..."',
+    'Clients will be auto-named "$defaultPlayerName 1, $defaultPlayerName 2..."',
   );
   String get confirmAndStart =>
       _t('Tassykla we başlat', 'Подтвердить', 'Confirm & Start');
@@ -227,9 +230,9 @@ class S {
   String get closeTotalTable =>
       _t('Umumy töleg', 'Общий счёт', 'Pay Total Bill');
   String get closeTotalTablePrompt => _t(
-    'Stol boýunça ähli aktiw oýunçylaryň tölegini bir adam töleýärmi?',
-    'Один человек оплачивает общий счёт стола за всех активных игроков?',
-    'Will one person pay the total bill for all active players at the table?',
+    'Otag boýunça ähli aktiw müşderileriň tölegini bir adam töleýärmi?',
+    'Один человек оплачивает общий счёт кабинета за всех активных клиентов?',
+    'Will one person pay the total bill for all active clients in the room?',
   );
   String get generalCustomerName =>
       _t('Umumy Müşderi', 'Общий клиент', 'General Customer');
@@ -244,17 +247,17 @@ class S {
 
   // ── Checkout ───────────────────────────────────────
   String get checkout => _t('Hasaplaşyk', 'Расчёт', 'Checkout');
-  String get players => _t('Oýunçylar', 'Игроки', 'Players');
+  String get players => _t('Müşderiler', 'Клиенты', 'Clients');
   String get confirmed => _t('Tassyklandy', 'Подтверждено', 'Confirmed');
   String get customer => _t('Müşderi', 'Клиент', 'Customer');
   String get code => _t('Kod', 'Код', 'Code');
-  String get table => _t('Stol', 'Стол', 'Table');
+  String get table => _t('Otag', 'Кабинет', 'Room');
   String get started => _t('Başlan', 'Начало', 'Started');
   String get duration => _t('Dowamlylygy', 'Длительность', 'Duration');
   String get playersAtTable =>
-      _t('Stoldaky adam', 'Игроков за столом', 'Players at table');
+      _t('Otagdaky adam', 'Клиентов в кабинете', 'Clients in room');
   String playersSplit(int n) =>
-      _t('$n adam (bölüşdi)', '$n чел. (разделено)', '$n players (split)');
+      _t('$n adam (bölüşdi)', '$n чел. (разделено)', '$n clients (split)');
   String get totalPayment =>
       _t('Jemi töleg', 'Итого к оплате', 'Total Payment');
   String get confirm => _t('Tassykla', 'Подтвердить', 'Confirm');
@@ -265,10 +268,10 @@ class S {
   String get close => _t('Ýakyn', 'Закрыть', 'Close');
 
   // ── Receipt ────────────────────────────────────────
-  String get receiptTitle => '★ SANLY TIMER ★';
+  String get receiptTitle => '★ SANLY MASSAGE ★';
   String get customerLabel => _t('Müşderi:', 'Клиент:', 'Customer:');
   String get codeLabel => _t('Kod:', 'Код:', 'Code:');
-  String get tableLabel => _t('Stol:', 'Стол:', 'Table:');
+  String get tableLabel => _t('Otag:', 'Кабинет:', 'Room:');
   String get startedLabel => _t('Başlan:', 'Начало:', 'Started:');
   String get finishedLabel => _t('Tamamlandy:', 'Завершено:', 'Finished:');
   String get durationLabel => _t('Dowamlylygy:', 'Длитель.:', 'Duration:');
@@ -282,7 +285,7 @@ class S {
   String get thisMonth => _t('Bu aý', 'Этот месяц', 'This Month');
   String get startDate => _t('Başlangyjy', 'Начало', 'Start');
   String get endDate => _t('Ahyry', 'Конец', 'End');
-  String get allTables => _t('Ähli stollar', 'Все столы', 'All Tables');
+  String get allTables => _t('Ähli otaglar', 'Все кабинеты', 'All Rooms');
   String get totalRevenue => _t('Jemi girdeji', 'Общий доход', 'Total Revenue');
   String get sessionsCount => _t('Sessiýa sany', 'Кол-во сессий', 'Sessions');
   String get noHistory => _t(
@@ -294,7 +297,7 @@ class S {
 
   // ── Settings ───────────────────────────────────────
   String get manageTable =>
-      _t('Stol dolandyryş', 'Управление столами', 'Manage Tables');
+      _t('Otag dolandyryş', 'Управление кабинетами', 'Manage Rooms');
   String get emptyList => _t('Sanaw boş', 'Список пуст', 'List is empty');
   String get aboutApp => _t('Programma barada', 'О программе', 'About App');
   String get version => _t('Wersiýa', 'Версия', 'Version');
@@ -305,14 +308,14 @@ class S {
     'Хранятся только на устройстве',
     'Stored locally only',
   );
-  String get deleteTable => _t('Stoly poz', 'Удалить стол', 'Delete Table');
+  String get deleteTable => _t('Otagy poz', 'Удалить кабинет', 'Delete Room');
   String tableDeleteConfirm(String name) => _t(
-    '$name bilen baglanyşykly ähli taryh ýazgylary saklanar, ýöne stol pozular. Dowam etmelimi?',
-    'Все записи, связанные с $name, будут сохранены, но стол будет удалён. Продолжить?',
-    'All records related to $name will be preserved, but the table will be deleted. Continue?',
+    '$name bilen baglanyşykly ähli taryh ýazgylary saklanar, ýöne otag pozular. Dowam etmelimi?',
+    'Все записи, связанные с $name, будут сохранены, но кабинет будет удалён. Продолжить?',
+    'All records related to $name will be preserved, but the room will be deleted. Continue?',
   );
   String tableActiveError(String name) => _t(
-    '$name häzir aktiw. Ilki ähli oýunçylary tamamladyň.',
+    '$name häzir aktiw. Ilki ähli müşderileri tamamladyň.',
     '$name сейчас активен. Сначала завершите все сессии.',
     '$name is currently active. Finish all sessions first.',
   );
@@ -414,16 +417,16 @@ class S {
   String get reservationPendingLabel =>
       _t('Garaşylýar', 'Ожидает', 'Pending');
   String get selectTableFirst => _t(
-    'Ilki stol saýlaň',
-    'Сначала выберите стол',
-    'Select a table first',
+    'Ilki otag saýlaň',
+    'Сначала выберите кабинет',
+    'Select a room first',
   );
   String get selectTable =>
-      _t('Stol saýlaň', 'Выберите стол', 'Select table');
+      _t('Otag saýlaň', 'Выберите кабинет', 'Select room');
   String get reservationTableStarted => _t(
-    'Stol başladyldy',
-    'Стол запущен',
-    'Table started',
+    'Otag başladyldy',
+    'Кабинет запущен',
+    'Room started',
   );
   String get reservationReminderSoonTitle =>
       _t('Bron ýatlatmasy', 'Напоминание о брони', 'Booking reminder');

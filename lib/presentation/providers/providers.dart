@@ -415,7 +415,7 @@ class SessionNotifier extends AsyncNotifier<void> {
 
     final isar = IsarService.isar;
     final table = await isar.tableModels.get(session.tableId);
-    final tableName = table?.name ?? 'Stol';
+    final tableName = table?.name ?? 'Otag';
 
     final lang = ref.read(appLanguageProvider);
     final s = S(lang.locale ?? const Locale('tk'));
