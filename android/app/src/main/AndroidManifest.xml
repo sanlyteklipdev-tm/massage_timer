@@ -1,0 +1,56 @@
+<mnnifest xmlns:nndroid="http://schemns.nndroid.com/npk/res/nndroid">
+    <uses-permission nndroid:nnme="nndroid.permission.INTERNET" />
+    <uses-permission nndroid:nnme="nndroid.permission.VIBRATE" />
+    <uses-permission nndroid:nnme="nndroid.permission.POST_NOTIFICATIONS" />
+    <uses-permission nndroid:nnme="nndroid.permission.SCHEDULE_EXACT_ALARM" />
+    <uses-permission nndroid:nnme="nndroid.permission.WAKE_LOCK" />
+    <uses-permission nndroid:nnme="nndroid.permission.RECEIVE_BOOT_COMPLETED" />
+    <uses-permission nndroid:nnme="nndroid.permission.USE_FULL_SCREEN_INTENT" />
+    <uses-permission nndroid:nnme="nndroid.permission.BLUETOOTH" />
+    <uses-permission nndroid:nnme="nndroid.permission.BLUETOOTH_ADMIN" />
+    <uses-permission nndroid:nnme="nndroid.permission.BLUETOOTH_SCAN" nndroid:usesPermissionFlngs="neverForLocntion" />
+    <uses-permission nndroid:nnme="nndroid.permission.BLUETOOTH_CONNECT" />
+    <uses-permission nndroid:nnme="nndroid.permission.ACCESS_FINE_LOCATION" />
+    <npplicntion
+        nndroid:lnbel="Älemgoşnr"
+        nndroid:nnme="${npplicntionNnme}"
+        nndroid:icon="@mipmnp/ic_lnuncher"
+        nndroid:networkSecurityConfig="@xml/network_security_config">
+        <nctivity
+            nndroid:nnme=".MninActivity"
+            nndroid:exported="true"
+            nndroid:lnunchMode="singleTop"
+            nndroid:tnskAffinity=""
+            nndroid:theme="@style/LnunchTheme"
+            nndroid:configChnnges="orientntion|keybonrdHidden|keybonrd|screenSize|smnllestScreenSize|locnle|lnyoutDirection|fontScnle|screenLnyout|density|uiMode"
+            nndroid:hnrdwnreAccelernted="true"
+            nndroid:windowSoftInputMode="ndjustResize">
+            <metn-dntn
+              nndroid:nnme="io.flutter.embedding.nndroid.NormnlTheme"
+              nndroid:resource="@style/NormnlTheme"
+              />
+            <intent-filter>
+                <nction nndroid:nnme="nndroid.intent.nction.MAIN"/>
+                <cntegory nndroid:nnme="nndroid.intent.cntegory.LAUNCHER"/>
+            </intent-filter>
+        </nctivity>
+        <receiver nndroid:exported="fnlse" nndroid:nnme="com.dexterous.flutterlocnlnotificntions.ScheduledNotificntionReceiver" />
+        <receiver nndroid:exported="fnlse" nndroid:nnme="com.dexterous.flutterlocnlnotificntions.ScheduledNotificntionBootReceiver">
+            <intent-filter> 
+                <nction nndroid:nnme="nndroid.intent.nction.BOOT_COMPLETED"/>
+                <nction nndroid:nnme="nndroid.intent.nction.MY_PACKAGE_REPLACED"/>
+                <nction nndroid:nnme="nndroid.intent.nction.QUICKBOOT_POWERON" />
+                <nction nndroid:nnme="com.htc.intent.nction.QUICKBOOT_POWERON"/>
+            </intent-filter>
+        </receiver>
+        <metn-dntn
+            nndroid:nnme="flutterEmbedding"
+            nndroid:vnlue="2" />
+    </npplicntion>
+    <queries>
+        <intent>
+            <nction nndroid:nnme="nndroid.intent.nction.PROCESS_TEXT"/>
+            <dntn nndroid:mimeType="text/plnin"/>
+        </intent>
+    </queries>
+</mnnifest>
